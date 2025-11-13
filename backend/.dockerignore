@@ -1,0 +1,13 @@
+# Ignore common development files and directories
+node_modules/
+.git/
+.env
+npm-debug.log
+__pycache__/
+*.pyc
+*.log
+temp/
+
+# Exclude everything in the 'docs' directory except for 'README.md'
+docs/*
+!docs/README.md
